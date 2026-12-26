@@ -1,17 +1,3 @@
-<!--
-  ============================================================
-  GUIDE RAPIDE - À LIRE AVANT DE PUBLIER
-  ============================================================
-  1. Remplace [ton-username], [ton-email] et [ton-profil]
-     par tes vraies coordonnées (voir les sections
-     Statistiques GitHub et Me contacter ci-dessous)
-  2. Crée un dépôt GitHub portant EXACTEMENT le même nom
-     que ton compte (ex : si ton compte s'appelle
-     "aris-dev", le dépôt doit s'appeler "aris-dev")
-  3. Mets ce fichier sous le nom README.md dans ce dépôt
-  ============================================================
--->
-
 <div align="center">
 
 # 👋 Salut, moi c'est Aris !
@@ -20,7 +6,7 @@
 
 **Mechouek Lamara Aris**
 
-![Profil Views](https://komarev.com/ghpvc/?username=[ton-username]&color=brightgreen&style=for-the-badge)
+![Profil Views](https://komarev.com/ghpvc/?username=lamaraaris&color=brightgreen&style=for-the-badge)
 
 Je suis passionné par le développement web et mobile et la résolution de problèmes.
 
@@ -72,9 +58,9 @@ Je suis passionné par le développement web et mobile et la résolution de prob
 
 <div align="center">
 
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=[ton-username]&show_icons=true&count_private=true&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
+![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=lamaraaris&show_icons=true&count_private=true&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
 
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=[ton-username]&layout=compact&title_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
+![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=lamaraaris&layout=compact&title_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
 
 </div>
 
@@ -84,9 +70,7 @@ Je suis passionné par le développement web et mobile et la résolution de prob
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-[ton-username]-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/[ton-username])
-[![Email](https://img.shields.io/badge/Email-[ton-email]-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[ton-email])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mechouek_Lamara_Aris-2EA44F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[ton-profil])
+[![GitHub](https://img.shields.io/badge/GitHub-lamaraaris-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lamaraaris)
 
 </div>
 
