@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Salut, moi c'est Aris !
+# 👋 Salut, moi c'est Mechouek Lamara Aris !
 
 ### 🎓 Étudiant en BUT Informatique
 
