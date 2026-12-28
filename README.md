@@ -63,5 +63,5 @@ Je suis passionné par le développement web et mobile et la résolution de prob
 ---
 
 <div align="center">
-### Merci de visiter mon profil ! 😊
+ Merci de visiter mon profil ! 😊
 </div>
