@@ -4,8 +4,6 @@
 
 ### 🎓 Étudiant en BUT Informatique
 
-**Mechouek Lamara Aris**
-
 ![Profil Views](https://komarev.com/ghpvc/?username=lamaraaris&color=brightgreen&style=for-the-badge)
 
 Je suis passionné par le développement web et mobile et la résolution de problèmes.
@@ -52,19 +50,7 @@ Je suis passionné par le développement web et mobile et la résolution de prob
 - ⚙️ **JavaScript** — rendre mes sites web interactifs
 - 🐍 **Python** — approfondir mes connaissances et progresser
 
----
 
-## 📊 Mes statistiques GitHub
-
-<div align="center">
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=lamaraaris&show_icons=true&count_private=true&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
-
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=lamaraaris&layout=compact&title_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=238636)
-
-</div>
-
----
 
 ## 📫 Me contacter
 
