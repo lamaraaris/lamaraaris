@@ -63,9 +63,5 @@ Je suis passionné par le développement web et mobile et la résolution de prob
 ---
 
 <div align="center">
-
 ### Merci de visiter mon profil ! 😊
-
-*« Le code, c'est comme l'art : on commence par copier, puis on finit par créer. »*
-
 </div>
